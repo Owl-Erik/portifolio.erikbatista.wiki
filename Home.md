@@ -18,7 +18,7 @@ Foto capa: https://postimg.cc/qtvKS5MS
 Receitas de Mãe:https://www.behance.net/gallery/183732149/Lyor-Receitas-de-Mae-Campanha-de-Dia-das-Maes <br>
 Foto capa: https://postimg.cc/VdsDmD69
 -------------------
-Mini Catálogo - Linha Matt - Wolff:
+Mini Catálogo - Linha Matt - Wolff: https://www.behance.net/gallery/141281043/MINI-CATALOG-Linha-MATT-WOLFF-Catalog-Brochure
 Foto capa:https://postimg.cc/vxVmgpG1
 ---------------
 
@@ -29,3 +29,6 @@ Texto: Designer gráfico com mais de 3 anos de experiência no mercado de Home&D
 Desenvolvo key visuals para campanhas, além de possuir repertório com marcas do segmento.
 Acompanho têndencias de Home&Decor, arquitetura, moda e design de produtos.
 Produzo infográficos dos produtos das marcas Wolff & Lyor para o canal de e-commerce da Amazon Brasil.
+
+# Contato:
+Duas caixas de texto uma pro cliente descrever o nome do projeto e um outropara um breve resumo sobre o mesmo e o botão de enviar!
